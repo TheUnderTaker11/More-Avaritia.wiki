@@ -1,3 +1,5 @@
+## Advanced Solar Panels
+* Quantum Generator - Allows you to configure the amount of EU/t you output, and can even override the glass fiber cable's limit.
 ## Applied Energistics 2
 * _**Adds an item to the infinity catalyst recipe: 64k Storage Component.**_
 * Creative Energy Cell - Can only be used to power your ME system.
@@ -18,7 +20,10 @@
 * Creative Mill - Produces 10,000 GP when placed.
 * Creative Spike - Insta kills whatever is above it, but mobs won't drop any items when killed by it.
 * Creative Drum - Requires 4 Creative Mills to make, and will allow you to withdraw infinite amounts of whatever liquid you put in it.
-* Creative Energy Source - Requires 4 Creative Spikes, 5 Creative Mills, and a whole lot of perfected opinium cores to make. Produces about 16 million rf/t per side. 
+* Creative Energy Source - Requires 4 Creative Spikes, 5 Creative Mills, and a whole lot of perfected opinium cores to make. Produces about 16 million rf/t per side.
+## Extreme Reactors
+* Creative Reactor Coolant Port - Provides reactor with infinite water to turn into steam. (Made recipe relatively cheap.)
+* Creative Turbine Steam Generator - Provides turbine with max steam, making it generate at full blast for free.
 ## Psi
 * _**Adds an item to the infinity catalyst recipe: Psigem Block.**_
 * Creative CAD Assembly - Allows unhindered creation and casting of even the most powerful spells.
@@ -31,8 +36,19 @@
 * Creative Controller - Controller block that doesn't need power.
 * Creative Storage Disk - Holds infinite items, very expensive recipe.
 * Creative Fluid Storage Disk - Holds infinite fluids, very expensive recipe.
+## RFTools
+* Creative powercell - Outputs 20k rf/t per side, can hook up to an existing multiblock network.
+## Simply Jetpacks 2
+* Creative Jetpack - Jetpack that doesn't run out of energy, goes faster as well. Need either EnderIO or Thermal Expansion to have this recipe work, and will choose EnderIO if it can.
+## Steve's Carts 2
+* Creative Engine - **Not fully sure what any of the following do, as I don't know Steve's Carts. If someone could add the info that would be nice.**
+* Creative Hull - 
+* Creative Tank - 
+* Creative Incinerator - 
 ## Storage Drawers
 * Creative Storage Upgrade - Allows a drawer to hold almost infinite amounts of an item. Relatively cheap recipe since other mods like Quantum Storage and Minefactory Reloaded offer this feature.
+## Tech Reborn
+* Creative Panel - Produces 3.9 million rf/t.
 ## Thermal Expansion
 * _**Adds an item to the infinity catalyst recipe: Enderium Block.**_
 * Creative Flux Capacitor - Charges items at 12,500 rf/t.
