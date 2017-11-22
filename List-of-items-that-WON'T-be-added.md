@@ -3,3 +3,5 @@ Overall most/all item/block duplication things from other mods will not be added
 * Creative Energy Cube (Mekanism)
 * Creative Generator (Ic2)
 * Creative Builders Wand (Extra Utilities 2)
+* Creative Withdraw items/blocks(All storage mods. Only creative thing that will be added is infinite storage.)
+  * Same for liquids/gasses. No creative pulling out of things. Creative chest from Extra Utils, the withdraw upgrade on storage drawers, etc. etc.
