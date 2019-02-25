@@ -50,7 +50,7 @@
 ## Tech Reborn (1.10.2 ONLY, if you want it in a later version leave a request [here](https://github.com/TheUnderTaker11/More-Avaritia/issues))
 * Creative Panel - Produces 3.9 million rf/t.
 ## Thermal Expansion
-* _**Adds an item to the infinity catalyst recipe: Enderium Block.**_
+* _**Adds an item to the infinity catalyst recipe: Enderium Block.**_ (1.10.2 ONLY, vanilla Avaritia does this now.)
 * Creative Flux Capacitor - Charges items at 250,000 rf/t. (12,500 rf/t in 1.10.2)
 * Creative Conversion Kit - Changes any right clicked thermal expansion block into it's creative counterpart that can only be broken with the world breaker. Use wisely.
 ## Tinker's Construct
