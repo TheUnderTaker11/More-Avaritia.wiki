@@ -14,7 +14,7 @@
 * Creative Flux Capacitor - Can charge armor and held items at over a billion rf/t!
 * Creative RF Source - Requires 4 Creative Flux Capacitors to make, and outdoes about any other creative energy source.
 ## EnderIO
-* _**Adds an item to the infinity catalyst recipe: Dimensional Transiever.**_
+* _**Adds an item to the infinity catalyst recipe: Dimensional Transiever.**_ (1.10.2 ONLY)
 * Creative Capacitor Bank - Only outputs a max of 500k rf/t.
 ## Extra Utilities 2
 * Creative Mill - Produces 10,000 GP when placed.
