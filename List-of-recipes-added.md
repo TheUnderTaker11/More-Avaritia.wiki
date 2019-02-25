@@ -47,7 +47,7 @@
 * Creative Incinerator - 
 ## Storage Drawers
 * Creative Storage Upgrade - Allows a drawer to hold almost infinite amounts of an item. Relatively cheap recipe since other mods like Quantum Storage and Minefactory Reloaded offer this feature.
-## Tech Reborn
+## Tech Reborn (1.10.2 ONLY, if you want it in a later version leave a request [here](https://github.com/TheUnderTaker11/More-Avaritia/issues))
 * Creative Panel - Produces 3.9 million rf/t.
 ## Thermal Expansion
 * _**Adds an item to the infinity catalyst recipe: Enderium Block.**_
