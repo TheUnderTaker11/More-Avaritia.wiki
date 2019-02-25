@@ -40,7 +40,7 @@
 * Creative powercell - Outputs 20k rf/t per side, can hook up to an existing multiblock network.
 ## Simply Jetpacks 2
 * Creative Jetpack - Jetpack that doesn't run out of energy, goes faster as well. Need either EnderIO or Thermal Expansion to have this recipe work, and will choose EnderIO if it can.
-## Steve's Carts 2
+## Steve's Carts 2 (1.10.2 ONLY, if you want it in a later version leave a request [here](https://github.com/TheUnderTaker11/More-Avaritia/issues))
 * Creative Engine - **Not fully sure what any of the following do, as I don't know Steve's Carts. If someone could add the info that would be nice.**
 * Creative Hull - 
 * Creative Tank - 
