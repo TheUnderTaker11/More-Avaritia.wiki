@@ -51,7 +51,7 @@
 * Creative Panel - Produces 3.9 million rf/t.
 ## Thermal Expansion
 * _**Adds an item to the infinity catalyst recipe: Enderium Block.**_
-* Creative Flux Capacitor - Charges items at 12,500 rf/t.
+* Creative Flux Capacitor - Charges items at 250,000 rf/t. (12,500 rf/t in 1.10.2)
 * Creative Conversion Kit - Changes any right clicked thermal expansion block into it's creative counterpart that can only be broken with the world breaker. Use wisely.
 ## Tinker's Construct
 * _**Adds an item to the infinity catalyst recipe: Manyullyn Block.**_
