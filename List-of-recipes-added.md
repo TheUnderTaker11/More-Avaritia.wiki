@@ -49,6 +49,8 @@
 * Creative Storage Upgrade - Allows a drawer to hold almost infinite amounts of an item. Relatively cheap recipe since other mods like Quantum Storage and Minefactory Reloaded offer this feature.
 ## Tech Reborn (1.10.2 ONLY, if you want it in a later version leave a request [here](https://github.com/TheUnderTaker11/More-Avaritia/issues))
 * Creative Panel - Produces 3.9 million rf/t.
+## Thaumcraft (1.12.2 only)
+* Flux Sponge - An item that when right-clicked clears all Thaumcraft flux out of the aura in a 9x9 chunk area. Cheaper recipe due to it's very not-useful application.
 ## Thermal Expansion
 * _**Adds an item to the infinity catalyst recipe: Enderium Block.**_ (1.10.2 ONLY, vanilla Avaritia does this now.)
 * Creative Flux Capacitor - Charges items at 250,000 rf/t. (12,500 rf/t in 1.10.2)
