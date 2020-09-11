@@ -3,3 +3,6 @@ A pickaxe so infused with Nether Stars and Diamonds that it can insta-mine pract
 
 # Infinity -1 Hoe     
 An infinite durability hoe, designed to be used with farming station if you are lame enough to not just use a paper tinker's tool!
+
+# Infinity -1 Sword     
+Sword that does 60 attack damage and has infinite durability, plain and simple!
