@@ -9,6 +9,8 @@
 * Everlasting Guilty Pool - Uses the creative mana tablet to make, a mana pool that never runs out of mana! (Little hint is you can just make a mana mirror for that pool!)
 ## Cyberware
 * Creative Capacitor - Cyberware battery that will never run out.
+## Dank/Null mod
+* Creative Dank/Null - 52 slot dank/null, each slot has infinite storage. (why ever disable this when emerald already has 2 billion per slot?)
 ## Draconic Evolution
 * _**Adds an item to the infinity catalyst recipe: Awakened Core.**_
 * Creative Flux Capacitor - Can charge armor and held items at over a billion rf/t!
